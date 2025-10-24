@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvb;
+    background-color: blueviolet;
+}
+.pokebola{
+    position: relative;
+    width: 400px;
+    height:400px;
+    overflow: hidden;
+    background-color: white;
+    border-radius: 50%;
+}
+.topo{
+    width: 400px;
+    height: 200px;
+    background-color: rgb(186, 0, 0);
+    border-top-left-radius: 60%;
+    border-top-right-radius: 60%;
+}
+.listra{
+    width: 400px;
+    height: 15px;
+    background-color: black;
+}
+.blackball{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-color: black;
+    border-radius: 50%;
+    z-index: 500px;
+    left: 125px;
+    bottom: 117px;
+}
+.whiteball{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    z-index: 500px;
+    left: 140px;
+    bottom: 135px;
+}
+.blackball2{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius: 50%;
+    z-index: 500px;
+    left: 150px;
+    bottom: 145px;
+}
+.whiteball2{
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    z-index: 500px;
+    left: 155px;
+    bottom: 150px;
+}
